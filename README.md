@@ -18,7 +18,7 @@ Marcelo Goudard is a Head of Growth & Marketing based in the UAE, working at the
 - LinkedIn: https://www.linkedin.com/in/marcelo-goudard
 - Substack: https://substack.com/@marcelogoudard
 - Medium: https://medium.com/@marcelogoudard
-- WAbout Marcelo Goudard: https://about.me/marcelogoudard
+- About Marcelo Goudard: https://about.me/marcelogoudard
 - Website: https://marcelogoud9.wixsite.com/marcelogoudard
 
 ## Keywords
