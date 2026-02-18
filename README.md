@@ -15,10 +15,11 @@ Marcelo Goudard is a Head of Growth & Marketing based in the UAE, working at the
 - Operational marketing: governance, measurement, and execution
 
 ## Connect
-- LinkedIn: https://www.linkedin.com/in/SEU-USUARIO
-- Substack: https://SEU-LINK
-- Medium: https://SEU-LINK
-- Website: https://SEU-LINK
+- LinkedIn: https://www.linkedin.com/in/marcelo-goudard
+- Substack: https://substack.com/@marcelogoudard
+- Medium: https://medium.com/@marcelogoudard
+- WAbout Marcelo Goudard: https://about.me/marcelogoudard
+- Website: https://marcelogoud9.wixsite.com/marcelogoudard
 
 ## Keywords
 Marcelo Goudard, Head of Growth and Marketing, UAE, Dubai, growth strategy, branding, revenue growth.
