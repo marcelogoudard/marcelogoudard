@@ -1,6 +1,6 @@
 # Marcelo Goudard
 
-Marcelo Goudard is a Head of Growth & Marketing based in the UAE, working at the intersection of growth strategy, brand positioning, and commercial performance.
+Marcelo Goudard is a Chief Growth & Marketing Officer based in the UAE, working at the intersection of growth strategy, brand positioning, and commercial performance.
 
 ## Focus areas
 - Growth strategy and revenue acceleration (full-funnel)
@@ -20,9 +20,10 @@ Marcelo Goudard is a Head of Growth & Marketing based in the UAE, working at the
 - Medium: https://medium.com/@marcelogoudard
 - About Marcelo Goudard: https://about.me/marcelogoudard
 - Website: https://marcelogoud9.wixsite.com/marcelogoudard
+- https://www.marcelogoudard.online
 
 ## Keywords
-Marcelo Goudard, Head of Growth and Marketing, UAE, Dubai, growth strategy, branding, revenue growth.
+Marcelo Goudard, Chief Growth and Marketing Officer, UAE, Dubai, growth strategy, branding, revenue growth.
 
 
 <!--
